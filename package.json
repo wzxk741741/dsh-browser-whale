@@ -1,0 +1,50 @@
+{
+  "name": "dsh-browser-whale",
+  "version": "1.0.2",
+  "type": "module",
+  "description": "Whale Browser — let DSH see and drive the Edge/Chrome you are already using: tabs, screenshots, page actions, captcha enhancement, devtools and browser settings.",
+  "license": "MIT",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "extension",
+    "docs",
+    "README.md",
+    "INSTALL.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ],
+      "external": [
+        "react"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wzxk741741/dsh-browser-whale.git"
+  },
+  "homepage": "https://github.com/wzxk741741/dsh-browser-whale#readme"
+}

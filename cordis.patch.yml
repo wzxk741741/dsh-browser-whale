@@ -1,0 +1,13 @@
+# Whale Browser —— 让 DSH 看见并驱动你正在用的 Edge / Chrome。
+#
+# 这一层是插件在 Loader 里的注册行。config 会被 DSH 保留在 profile 里，
+# 插件升级不会覆盖主人改过的值。
+#
+#   port           本地 bridge 端口（扩展弹窗里要填同一个）
+#   snapshotChars  单次页面读数默认字符预算
+- insert:
+    - id: browser-whale
+      name: dsh-browser-whale
+      config:
+        port: 43190
+        snapshotChars: 3000

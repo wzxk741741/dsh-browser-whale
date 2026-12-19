@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Whale Browser Bridge</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <img class="logo" src="icons/icon-48.png" alt="Whale" />
+      <div class="titles">
+        <h1>Whale Browser Bridge</h1>
+        <p class="sub">DSH 浏览器管道 · v<span id="version">1.0.0</span></p>
+      </div>
+      <span id="dot" class="dot" title="连接状态"></span>
+    </header>
+
+    <section class="card">
+      <div class="row">
+        <span class="k">连接状态</span>
+        <span class="v" id="conn">读取中…</span>
+      </div>
+      <div class="row">
+        <span class="k">Bridge 端口</span>
+        <span class="v mono" id="cur-port">—</span>
+      </div>
+      <div class="row">
+        <span class="k">扩展 ID</span>
+        <span class="v mono small" id="ext-id" title="点击复制">—</span>
+      </div>
+      <div class="row">
+        <span class="k">浏览器</span>
+        <span class="v small" id="browser">—</span>
+      </div>
+      <div class="row">
+        <span class="k">最近轮询</span>
+        <span class="v small" id="last-poll">—</span>
+      </div>
+      <div class="row">
+        <span class="k">已执行命令</span>
+        <span class="v small" id="cmd-count">—</span>
+      </div>
+      <div class="row">
+        <span class="k">已挂 debugger</span>
+        <span class="v small" id="attached">—</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <label class="label" for="port">Bridge 端口（默认 43190）</label>
+      <div class="port-row">
+        <input id="port" type="number" min="1" max="65535" step="1" inputmode="numeric" />
+        <button id="save-port" class="btn primary">保存并重新配对</button>
+      </div>
+      <div class="btn-row">
+        <button id="repair" class="btn ghost">重新配对</button>
+        <button id="force-pair" class="btn ghost danger">强制重新配对</button>
+      </div>
+      <p class="hint">「强制重新配对」仅在宿主换过扩展 ID（旧 id 仍被占用）时使用。</p>
+    </section>
+
+    <section class="card">
+      <button id="open-setup" class="btn primary wide">打开 DSH 设置页</button>
+    </section>
+
+    <p class="err" id="last-error"></p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

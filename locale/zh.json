@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "小鲸浏览器",
+    "description": "让 AI 看见并操作你正在用的 Edge 浏览器：标签页、截图、页面操作、开发者工具与浏览器设置。"
+  },
+  "nav": {
+    "title": "浏览器"
+  },
+  "panel": {
+    "aria": "小鲸浏览器面板",
+    "title": "小鲸浏览器",
+    "subtitle": "看看你的 Edge：连接状态和所有标签页。"
+  },
+  "status": {
+    "connected": "已连接 Edge",
+    "waiting": "等待扩展连接",
+    "error": "宿主未响应",
+    "checking": "正在检查…"
+  },
+  "card": {
+    "connection": "连接"
+  },
+  "field": {
+    "extId": "扩展 ID",
+    "browser": "浏览器版本",
+    "heartbeat": "最近心跳",
+    "port": "端口",
+    "portAria": "本地 bridge 端口"
+  },
+  "action": {
+    "applyPort": "应用",
+    "refresh": "刷新"
+  },
+  "value": {
+    "unknown": "—",
+    "notReported": "未报告"
+  },
+  "heartbeat": {
+    "ms": "{n} 毫秒前",
+    "s": "{n} 秒前",
+    "min": "{n} 分钟前",
+    "none": "还没有心跳"
+  },
+  "guide": {
+    "title": "安装扩展（4 步）",
+    "intro": "扩展还没连上。装一次就好，之后会自动重连：",
+    "step1": "在 Edge 地址栏打开",
+    "step2": "打开右上角的「开发者模式」开关",
+    "step3": "点「加载解压缩的扩展」",
+    "step4": "选中下面这个扩展目录",
+    "copyUrl": "复制地址",
+    "copyPath": "复制路径",
+    "pathMissing": "宿主还没报告扩展目录，先确认插件已启用再点刷新。"
+  },
+  "copy": {
+    "ok": "已复制",
+    "failed": "复制失败，请手动选中文本"
+  },
+  "port": {
+    "invalid": "端口要填 1–65535 的数字"
+  },
+  "tabs": {
+    "title": "标签页",
+    "count": "{n} 个标签页",
+    "window": "窗口 {n}",
+    "focused": "当前窗口",
+    "active": "当前标签页",
+    "copyAria": "复制链接：{title}",
+    "emptyDisconnected": "扩展还没连上，先按上面的步骤装好扩展哦",
+    "emptyConnected": "扩展连上了，但没看到标签页…打开一个网页再刷新试试",
+    "emptyError": "读不到宿主状态",
+    "emptyErrorHint": "确认插件已启用，或换个端口再试。"
+  },
+  "footer": {
+    "setup": "打开安装页",
+    "updated": "最后更新 {time}",
+    "never": "还没成功读过状态"
+  },
+  "setup": {
+    "blocked": "浏览器拦截了新窗口，请手动打开 {url}",
+    "failed": "打不开安装页，请手动访问 {url}"
+  },
+  "error": {
+    "render": "面板渲染出错了，其他功能还能用。"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "Whale Browser",
+    "description": "Let the AI see and drive the Edge browser you are using: tabs, screenshots, page actions, DevTools and browser settings."
+  },
+  "nav": {
+    "title": "Browser"
+  },
+  "panel": {
+    "aria": "Whale Browser panel",
+    "title": "Whale Browser",
+    "subtitle": "A look at your Edge: connection state and every tab."
+  },
+  "status": {
+    "connected": "Edge connected",
+    "waiting": "Waiting for the extension",
+    "error": "Host not responding",
+    "checking": "Checking…"
+  },
+  "card": {
+    "connection": "Connection"
+  },
+  "field": {
+    "extId": "Extension ID",
+    "browser": "Browser version",
+    "heartbeat": "Last heartbeat",
+    "port": "Port",
+    "portAria": "Local bridge port"
+  },
+  "action": {
+    "applyPort": "Apply",
+    "refresh": "Refresh"
+  },
+  "value": {
+    "unknown": "—",
+    "notReported": "Not reported"
+  },
+  "heartbeat": {
+    "ms": "{n} ms ago",
+    "s": "{n} s ago",
+    "min": "{n} min ago",
+    "none": "No heartbeat yet"
+  },
+  "guide": {
+    "title": "Install the extension (4 steps)",
+    "intro": "The extension is not connected yet. Install it once and it reconnects by itself:",
+    "step1": "Open this address in Edge",
+    "step2": "Turn on the “Developer mode” switch",
+    "step3": "Click “Load unpacked”",
+    "step4": "Pick the extension folder below",
+    "copyUrl": "Copy address",
+    "copyPath": "Copy path",
+    "pathMissing": "The host has not reported the extension folder yet. Check that the plugin is enabled, then refresh."
+  },
+  "copy": {
+    "ok": "Copied",
+    "failed": "Copy failed — select the text manually"
+  },
+  "port": {
+    "invalid": "Port must be a number between 1 and 65535"
+  },
+  "tabs": {
+    "title": "Tabs",
+    "count": "{n} tabs",
+    "window": "Window {n}",
+    "focused": "Focused",
+    "active": "Active tab",
+    "copyAria": "Copy link: {title}",
+    "emptyDisconnected": "The extension is not connected yet — follow the steps above",
+    "emptyConnected": "The extension is connected but reported no tabs… open a page and refresh",
+    "emptyError": "Cannot read the host state",
+    "emptyErrorHint": "Make sure the plugin is enabled, or try another port."
+  },
+  "footer": {
+    "setup": "Open setup page",
+    "updated": "Updated {time}",
+    "never": "No successful read yet"
+  },
+  "setup": {
+    "blocked": "The browser blocked the new window — open {url} yourself",
+    "failed": "Cannot open the setup page — visit {url} yourself"
+  },
+  "error": {
+    "render": "The panel failed to render; other features still work."
+  }
+}
